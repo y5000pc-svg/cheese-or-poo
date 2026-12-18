@@ -1,1 +1,6 @@
-d99740210cdac149ecdcd4621d1af98987c5d3ee4fa1b5657d46b92b1e19fed4  index.html
+ec33f52dcbf2fc995f71f260ccf79400d5f4cf33b6a9b335b770b080c1ab3514  index.html
+e7e1c37f0c732eb2c70d00ca52d8ee0cfcc03451e19f3d69820dbf315104679a  promo/cheese-or-poo-cover.jpg.b64
+c695115225b015bee635c92497f43b096d3483f51947a82a190052bc004a657f  promo/launch-kit/profile-picture.png.b64
+8c63bf61d8b91ff212bb9e89e76ab8daf072837acf84a6fdbbdece23ff93c267  promo/cheese-or-poo-promo-v3.mp4
+ecf7f5da7ad8248a390d4121cf2f8e44502c1092867695c1acd20c92ef94ba8b  promo/cheese-or-poo-cover.jpg
+094749297548e59c5db92f10c951902229298432315c8ca76235a4311d09b791  promo/launch-kit/profile-picture.png
