@@ -1,25 +1,27 @@
 # Cheese or Poo?
 
-Backup of John's pendulum game, promo video and launch kit. Last updated 18 December 2026 (evening, Build v47).
+Backup of John's pendulum game, promo video and launch kit. Last updated 19 December 2026 (Build v49, approved by John: "That's good").
 
 Stop the longcase-clock pendulum dead centre in the glowing zone. Win and a mouse runs up the clock, sits in front of the closed cuckoo door nibbling cheese. Miss (or run out of time) and the cuckoo comes out backwards, shakes its tail, poos to the floor, then encores frontwards on recorded calls.
 
-## Game (Build v47)
+## Game (Build v49)
 
 - 20 levels, 30 seconds each, repeated tries until time runs out
-- Levels 1–10: pendulum swings slightly faster each level
+- Levels 1–10: pendulum swings slightly faster each level (period 1.90s → 1.18s); levels 11–14 held at 1.18s
+- Levels 15–20: pendulum gradually faster each level (1.14s, 1.10s, 1.06s, 1.02s, 0.98s, 0.94s)
 - Levels 10–20: continuous realistic butterflies as distractions, increasing by one per level (1 at level 10, 11 at level 20), correctly scaled against the cuckoo
 - LEVEL display and ADMIN button for jumping to any level for testing
 - Large photorealistic longcase clock, live correct-time hands, recorded tick-tock from the first swing (tap to start), recorded cuckoo calls, no perch, door shut until the bird emerges
-- Cuckoo and mouse matched to the promo video standard
+- Cuckoo and mouse matched to the promo video standard; mouse stays the same size as the climbing mouse, sitting on the little ledge with contact shadow; camera push-in removed so clock hands stay pinned on the dial (v48, approved by John)
 - Mouse ending (composite, see BACKUP_NOTES.md): sits nibbling cheese for 10 seconds, cuckoo door opens, mouse waves, goes inside, door closes behind it
 
 ## Promo and social
 
-- 28-second vertical promo video (`promo/cheese-or-poo-promo-v3.mp4`, base64 parts), cover image, caption and launch kit in `promo/`
+- 28-second vertical launch promo (`promo/cheese-or-poo-promo-v3.mp4`, base64 parts) and 32-second Day 2 "So Close" video (`promo/day2-so-close-v2.mp4`, base64 parts, shows both miss and win), cover image, captions and launch kit in `promo/`
 - Hashtag: #CheeseOrPoo
-- TikTok: @cheeseorpoo — https://www.tiktok.com/@cheeseorpoo/video/7720675050088697110
-- Instagram: @cheeseorpoo — https://www.instagram.com/p/DhGIlQ9hHO9/
+- TikTok: @cheeseorpoo — launch https://www.tiktok.com/@cheeseorpoo/video/7720675050088697110 , Day 2 https://www.tiktok.com/@cheeseorpoo/video/7720687430235376918
+- Instagram: @cheeseorpoo — launch https://www.instagram.com/p/DhGIlQ9hHO9/ , Day 2 https://www.instagram.com/cheeseorpoo/reel/DhGOEOHhW6U/
+- Early stats (19 Dec morning): Instagram Day 2 reel 11 views, TikTok 0 views, 0 followers on both, no comments from others yet
 - Both profiles set up with the mouse-and-cheese picture and bios (see `promo/launch-kit/`). Instagram creator comment is pinned; TikTok comment is posted but not pinned (pinning needs the TikTok app: long-press comment > Pin comment).
 
 ## Restore
@@ -34,6 +36,7 @@ Promo video and images:
 
 ```sh
 cat promo/cheese-or-poo-promo-v3.mp4.b64.part* | base64 -d > promo/cheese-or-poo-promo-v3.mp4
+cat promo/day2-so-close-v2.mp4.b64.part* | base64 -d > promo/day2-so-close-v2.mp4
 base64 -d promo/cheese-or-poo-cover.jpg.b64 > promo/cheese-or-poo-cover.jpg
 base64 -d promo/launch-kit/profile-picture.png.b64 > promo/launch-kit/profile-picture.png
 ```

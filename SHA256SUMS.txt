@@ -1,6 +1,7 @@
-ec33f52dcbf2fc995f71f260ccf79400d5f4cf33b6a9b335b770b080c1ab3514  index.html
-e7e1c37f0c732eb2c70d00ca52d8ee0cfcc03451e19f3d69820dbf315104679a  promo/cheese-or-poo-cover.jpg.b64
-c695115225b015bee635c92497f43b096d3483f51947a82a190052bc004a657f  promo/launch-kit/profile-picture.png.b64
+05b5df752dec21f3db59e475fc62dcb2fac24efeaea2c30ad9443e663db3db34  index.html
+7118a0467a856cb888b1ee6a241aa5063fc643537620ce37be6926fd070f781d  promo/day2-so-close-v2.mp4
 8c63bf61d8b91ff212bb9e89e76ab8daf072837acf84a6fdbbdece23ff93c267  promo/cheese-or-poo-promo-v3.mp4
 ecf7f5da7ad8248a390d4121cf2f8e44502c1092867695c1acd20c92ef94ba8b  promo/cheese-or-poo-cover.jpg
+e7e1c37f0c732eb2c70d00ca52d8ee0cfcc03451e19f3d69820dbf315104679a  promo/cheese-or-poo-cover.jpg.b64
 094749297548e59c5db92f10c951902229298432315c8ca76235a4311d09b791  promo/launch-kit/profile-picture.png
+c695115225b015bee635c92497f43b096d3483f51947a82a190052bc004a657f  promo/launch-kit/profile-picture.png.b64
