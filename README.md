@@ -48,3 +48,27 @@ sha256sum -c SHA256SUMS.txt
 ```
 
 Then open `index.html` in a browser to play.
+
+## Protected version — Build v49 (approved by John, 19 December 2026)
+
+John asked for this version to be protected so he can always get back to it.
+
+- Protected branch: `build-v49-approved`
+- Protected commit: `f4e0d3b8a805c4a6ac882b0fbfe8026540de6910`
+- Game checksum (restored `index.html` SHA-256): `05b5df752dec21f3db59e475fc62dcb2fac24efeaea2c30ad9443e663db3db34`
+- The GitHub connector cannot create tags or releases, so a dedicated branch protects this exact commit instead. Do not push to or delete `build-v49-approved`.
+- Note: the in-app game space keeps only the newest 10 saved versions, so this GitHub branch is the durable protection.
+
+To return to exactly Build v49:
+
+```sh
+git clone https://github.com/y5000pc-svg/cheese-or-poo.git
+cd cheese-or-poo
+git checkout build-v49-approved
+# or, equivalently: git checkout f4e0d3b8a805c4a6ac882b0fbfe8026540de6910
+cat index.html.b64.part* | base64 -d > index.html
+sha256sum index.html
+# must print: 05b5df752dec21f3db59e475fc62dcb2fac24efeaea2c30ad9443e663db3db34  index.html
+```
+
+Then open `index.html` in a browser — it is exactly Build v49. Promo videos restore the same way from `promo/*.b64.part*` (see Restore above) and verify with `sha256sum -c SHA256SUMS.txt` after restoring.

@@ -22,3 +22,10 @@ The fully AI-generated mouse film (one continuous realistic film of the same end
 - Hashtag #CheeseOrPoo
 
 No passwords, codes or credentials are stored in this backup.
+
+## Protected Build v49
+
+- Branch `build-v49-approved` points at commit `f4e0d3b8a805c4a6ac882b0fbfe8026540de6910` (19 Dec 2026 backup). John approved this build ("That's good") and asked for it to be protected so he can always get back to it.
+- Game `index.html` SHA-256: `05b5df752dec21f3db59e475fc62dcb2fac24efeaea2c30ad9443e663db3db34`
+- Connector has no tag/release creation, so the branch is the protection; do not push to or delete it. In-app space keeps only newest 10 versions; GitHub is durable.
+- Restore: `git checkout build-v49-approved`, then `cat index.html.b64.part* | base64 -d > index.html`, verify checksum above.
