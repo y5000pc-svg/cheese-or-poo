@@ -49,3 +49,9 @@ Open `index.html` to play (Build v104). Game SHA-256: `584ae989f6c50ff1a63848baf
 - Protected branch: `build-v49-approved`, commit `f4e0d3b8a805c4a6ac882b0fbfe8026540de6910`. Do not push to or delete it; later backups go on `main` only.
 - Build v49 game SHA-256: `05b5df752dec21f3db59e475fc62dcb2fac24efeaea2c30ad9443e663db3db34`
 - Restore v49: `git checkout build-v49-approved`, then `cat index.html.b64.part* | base64 -d > index.html` and verify the checksum above.
+
+## Protected version — Build v104 (100 levels, protected at John's request, 1 January 2027)
+
+- Protected branch: `build-v104-approved`, commit `c76bda7aac70db26a0679ee9e1910079196bfedb`. Do not push to or delete it; later backups go on `main` only.
+- Build v104 game SHA-256: `584ae989f6c50ff1a63848bafe6fd46c5c60e17d409c17daff83066046eba39c`
+- Restore v104: `git checkout build-v104-approved`, then `cat index.html.b64.part* | base64 -d > index.html` and verify the checksum above.

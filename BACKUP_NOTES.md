@@ -12,3 +12,7 @@
 ## Protected Build v49
 
 - Branch `build-v49-approved` at `f4e0d3b8a805c4a6ac882b0fbfe8026540de6910`, untouched (main/gh-pages only).
+
+## Protected Build v104
+
+- Branch `build-v104-approved` at `c76bda7aac70db26a0679ee9e1910079196bfedb`, created at John's "Protect that backup" 1 Jan 2027. Do not push to or delete it; later backups main/gh-pages only. Protected Build v49 also untouched.
