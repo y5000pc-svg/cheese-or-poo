@@ -1,4 +1,4 @@
-# Backup notes — 1 January 2027 (Build v101)
+# Backup notes — 1 January 2027 evening (Build v101 + Level 44 / Level 47 v6 promos)
 
 ## What is in this backup
 
@@ -9,6 +9,7 @@
 - White-mice picnic promo v3 added as 32 base64 parts `promo/picnic-promo-v3-white.mp4.b64.part00`-`part31` + caption; SHA-256 `12982e8e0c00e7cc47fd12beaab0e10b16a66620c6e54e1fe7f536a089c2a4ce`, rebuilt byte-identical.
 - Earlier promos/picnic/cover/launch kit already on GitHub, unchanged; checksums in SHA256SUMS.txt.
 - Superseded `index.html.part00`-`part04` remain untouched.
+- Evening update at John's "backup everything": game Build v101 verified unchanged (export SHA-256 matches the earlier v101 backup, main was still at that backup's commit), so game parts were not re-pushed. Added Level 44 promo v1 as 39 base64 parts `promo/level44-promo-v1.mp4.b64.part00`-`part38` + caption, SHA-256 `8d4f83933a549afa7ce91d6063deba79929d05d905a9dea6ca6ed6c446f6840a`; smaller 720x1280 encode as 23 parts `promo/level44-promo-v1-small.mp4.b64.part00`-`part22`, SHA-256 `66b3b4d97e0c4fecc08749661b437bb39e34a33e906a0333f2e5d1fced2bfd9b`; Level 47 promo v6 as 43 parts `promo/level47-promo-v6.mp4.b64.part00`-`part42` + caption, SHA-256 `5ee6edaa1b929c2861c46dc78f0d5a6b185add5d68747d603089c10867b66111`. All rebuilt from parts byte-identical before pushing. Level 44 TikTok: https://www.tiktok.com/@cheeseorpoo/video/7725964013334580502; Instagram posting still in progress at backup time. Level 47 v6 not posted.
 - No passwords, codes or credentials in this backup.
 
 ## Protected Build v49

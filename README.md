@@ -1,6 +1,6 @@
 # Cheese or Poo?
 
-Backup of John's game, promo videos, picnic film and launch kit. Last updated 1 January 2027 (Build v101, 72 levels — current work; backed up at John's "Yes, update the public link to Build v101 and back it up").
+Backup of John's game, promo videos, picnic film and launch kit. Last updated 1 January 2027 evening (Build v101, 72 levels — current work; game unchanged since the Build v101 backup earlier today, new Level 44 / Level 47 v6 promos added at John's "backup everything").
 
 Tagline: **time it just right**. The mouse is Cheese; the cuckoo is Poo.
 Playable public link: https://y5000pc-svg.github.io/cheese-or-poo/ (GitHub Pages, `gh-pages` branch).
@@ -20,8 +20,8 @@ Playable public link: https://y5000pc-svg.github.io/cheese-or-poo/ (GitHub Pages
 
 ## Promo, picnic and social
 
-- Launch promo v3, Day 2 video, picnic promos v1 and v3-white, Level 47 Night Valley promo, cover, captions, launch kit in `promo/`; original picnic film in `picnic/`.
-- #CheeseOrPoo; TikTok @cheeseorpoo and Instagram @cheeseorpoo. Launch/Day 2 posts live on both (18 Dec 2026); picnic promos and Level 47 promo posted 1 Jan 2027; white-mice picnic: TikTok https://www.tiktok.com/@cheeseorpoo/video/7725913875035524374, Instagram https://www.instagram.com/cheeseorpoo/reel/DhqfPufgx4i/; Level 47: TikTok https://www.tiktok.com/@cheeseorpoo/video/7725912578831977750, Instagram https://www.instagram.com/cheeseorpoo/reel/DhqeoE2hKxh/.
+- Launch promo v3, Day 2 video, picnic promos v1 and v3-white, Level 47 Night Valley promos v1 and v6 (v6 clean iPhone encode, level 44 balloon, Cheese inside basket; not posted — John chose the Level 44 gameplay promo instead), Level 44 Waterfall and Lake promo v1 (from actual level 44 gameplay) plus its smaller 720x1280 encode, cover, captions, launch kit in `promo/`; original picnic film in `picnic/`.
+- #CheeseOrPoo; TikTok @cheeseorpoo and Instagram @cheeseorpoo. Launch/Day 2 posts live on both (18 Dec 2026); picnic promos and Level 47 promo posted 1 Jan 2027; white-mice picnic: TikTok https://www.tiktok.com/@cheeseorpoo/video/7725913875035524374, Instagram https://www.instagram.com/cheeseorpoo/reel/DhqfPufgx4i/; Level 47 v1: TikTok https://www.tiktok.com/@cheeseorpoo/video/7725912578831977750, Instagram https://www.instagram.com/cheeseorpoo/reel/DhqeoE2hKxh/. Level 44: TikTok https://www.tiktok.com/@cheeseorpoo/video/7725964013334580502 (posted 1 Jan 2027 evening; Instagram post was still being completed when this backup was made, so no Instagram URL is recorded here).
 
 ## Restore
 
@@ -33,6 +33,9 @@ cat promo/day2-so-close-v2.mp4.b64.part* | base64 -d > promo/day2-so-close-v2.mp
 cat promo/picnic-promo-v1.mp4.b64.part* | base64 -d > promo/picnic-promo-v1.mp4
 cat promo/level47-promo-v1.mp4.b64.part* | base64 -d > promo/level47-promo-v1.mp4
 cat promo/picnic-promo-v3-white.mp4.b64.part* | base64 -d > promo/picnic-promo-v3-white.mp4
+cat promo/level44-promo-v1.mp4.b64.part* | base64 -d > promo/level44-promo-v1.mp4
+cat promo/level44-promo-v1-small.mp4.b64.part* | base64 -d > promo/level44-promo-v1-small.mp4
+cat promo/level47-promo-v6.mp4.b64.part* | base64 -d > promo/level47-promo-v6.mp4
 base64 -d promo/cheese-or-poo-cover.jpg.b64 > promo/cheese-or-poo-cover.jpg
 base64 -d promo/launch-kit/profile-picture.png.b64 > promo/launch-kit/profile-picture.png
 sha256sum -c SHA256SUMS.txt
