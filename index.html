@@ -1,10 +1,10 @@
 <!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cheese or Poo?</title><style>html,body{margin:0;height:100%;background:#17110c;color:#f5e6c8;font-family:Georgia,serif}#l{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;font-size:22px;text-align:center;padding:20px}</style></head><body><div id="l">Loading Cheese or Poo?…</div><script>
 (async()=>{try{
-const names=Array.from({length:32},(_,i)=>'part'+String(i).padStart(2,'0')+'.txt?v=101');
+const names=Array.from({length:32},(_,i)=>'part'+String(i).padStart(2,'0')+'.txt?v=104');
 let done=0;
 const parts=await Promise.all(names.map(async n=>{const r=await fetch(n);if(!r.ok)throw new Error(n+' '+r.status);const t=await r.text();done++;document.getElementById('l').textContent='Loading Cheese or Poo?… '+Math.round(done/32*100)+'%';return t;}));
 const html=parts.join('');
-if(!html.includes('Build v101'))throw new Error('wrong build');
+if(!html.includes('Build v104'))throw new Error('wrong build');
 document.open();document.write(html);document.close();
 }catch(e){document.getElementById('l').textContent='Sorry, the game could not load ('+e.message+'). Please refresh.';}})();
 </script></body></html>
