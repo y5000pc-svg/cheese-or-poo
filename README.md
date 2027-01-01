@@ -1,18 +1,18 @@
 # Cheese or Poo?
 
-Backup of John's game, promo videos, picnic film and launch kit. Last updated 1 January 2027 (Build v95, 72 levels — current work, not yet approved by John as a whole; backed up at his "Back up Build v95 to GitHub").
+Backup of John's game, promo videos, picnic film and launch kit. Last updated 1 January 2027 (Build v101, 72 levels — current work; backed up at John's "Yes, update the public link to Build v101 and back it up").
 
 Tagline: **time it just right**. The mouse is Cheese; the cuckoo is Poo.
 Playable public link: https://y5000pc-svg.github.io/cheese-or-poo/ (GitHub Pages, `gh-pages` branch).
 
-## Game (Build v95) — 72 levels
+## Game (Build v101) — 72 levels
 
 - **Levels 1-20, clock:** stop the longcase-clock pendulum in the glowing zone; faster each level, butterflies 10-20. Win: Cheese runs up, sits on the ledge in front of the closed cuckoo door at climbing size, nibbles 10 seconds, waves, goes inside. Miss/time-up: Poo out backwards, poos, encores frontwards. Live correct-time hands, recorded tick-tock, no perch.
-- **Levels 21-41, valley:** Cheese and (family levels) 10 babies time jumps across swings/crossings; all must make it. Miss: river, Poo poos to the bottom of the valley. Level 28 rolling log travels back and forth across the river; Level 31 rope bridge gives much more opportunity to cross; levels 34-41 redesigned as eight different one-tap games (duck Poo's swoop, butterfly islets, cheese snatch, cheese carry, babies in pairs, rainy puddles, sunset cheese wheel, three-stage Final).
-- **Levels 42-51, hot-air balloon:** Cheese drops parachuting cheese parcels to 10 babies over different terrain; lively babies (not in a line), correctly scaled animals with real gait/flap cycles, rabbits popping heads from grass. Keep trying full 90 seconds, one parachute at a time until it lands.
+- **Levels 21-41, valley:** Cheese and (family levels) 10 babies time jumps across swings/crossings; all must make it. Miss: river, Poo poos to the bottom of the valley. Level 28 rolling log travels back and forth across the river; Level 31 rope bridge gives much more opportunity to cross; levels 34-40 redesigned as eight different one-tap games; Level 41 is now the first balloon stage (balloon levels 41-51).
+- **Levels 41-51, hot-air balloon:** Cheese drops parachuting cheese parcels to 10 babies over different terrain; lively babies (not in a line), correctly scaled animals with real gait/flap cycles, rabbits popping heads from grass. Keep trying full 90 seconds, one parachute at a time until it lands.
 - **Levels 52-72, Christmas sleigh:** Santa drives a beautiful ornate sleigh pulled by galloping reindeer, whooshing/swooping across town over snowy Christmas terrain with proper stone-built houses. Children jump up for the presents below (different clothes on every reset), presents dropped on target, last drop cheese to Cheese the mouse, who runs, jumps and catches it on target. Twinkling stars, snow, snowmen, children snowball fights with real walking legs, elves grounded, fox on the ground, real Christmas tree with twinkly fairy lights and star, all to proper scale. Poo in a Santa hat poos coal on time-up.
-- **Celebration:** approved ring-a-ring o' roses picnic film (28.15s; mice eat cheese first, dance to recorded piano, fall down together; John approved "Okay the video is good now" 1 Jan 2027) plays to the end after every completed level; SKIP only, if nothing is pressed it plays out before NEXT LEVEL.
-- **Desktop:** fills the whole computer screen edge to edge, playfield full-height at true proportions; phone layout unchanged.
+- **Celebration:** approved ring-a-ring o' roses picnic film (28.15s; white mice eat cheese first, dance to recorded piano, fall down together) plays full screen to the end after every completed level; SKIP only. Cheese and babies are white mice throughout (Build v97, flashes fixed v98). When a level ends won or lost gameplay stops: win full-screen celebration, lose Poo comes in and poos, then complete restart (v101).
+- **Desktop:** game uses the whole computer screen (v100), same brightness/sharpness across (v96), FULL SCREEN button; phone layout unchanged.
 - **Timers:** countdown counts until completed or failed, then pauses once completed. 30 seconds clock/single; shared 90 seconds family/balloon/sleigh drops.
 - **Failure:** after Poo has done his poo the level restarts completely by itself.
 - LEVEL display and ADMIN jump (1-72).
@@ -20,8 +20,8 @@ Playable public link: https://y5000pc-svg.github.io/cheese-or-poo/ (GitHub Pages
 
 ## Promo, picnic and social
 
-- Launch promo v3, Day 2 video and picnic promo v1 (win and miss both shown), cover, captions, launch kit in `promo/`; original picnic film in `picnic/`.
-- #CheeseOrPoo; TikTok @cheeseorpoo and Instagram @cheeseorpoo. Launch/Day 2 posts live on both (18 Dec 2026); picnic promo posted 1 Jan 2027: TikTok https://www.tiktok.com/@cheeseorpoo/video/7725868886226226454, Instagram https://www.instagram.com/p/DhqOPhVBW98/.
+- Launch promo v3, Day 2 video, picnic promos v1 and v3-white, Level 47 Night Valley promo, cover, captions, launch kit in `promo/`; original picnic film in `picnic/`.
+- #CheeseOrPoo; TikTok @cheeseorpoo and Instagram @cheeseorpoo. Launch/Day 2 posts live on both (18 Dec 2026); picnic promos and Level 47 promo posted 1 Jan 2027; white-mice picnic: TikTok https://www.tiktok.com/@cheeseorpoo/video/7725913875035524374, Instagram https://www.instagram.com/cheeseorpoo/reel/DhqfPufgx4i/; Level 47: TikTok https://www.tiktok.com/@cheeseorpoo/video/7725912578831977750, Instagram https://www.instagram.com/cheeseorpoo/reel/DhqeoE2hKxh/.
 
 ## Restore
 
@@ -31,12 +31,14 @@ cat picnic/cheese-and-babies-picnic.mp4.b64.part* | base64 -d > picnic/cheese-an
 cat promo/cheese-or-poo-promo-v3.mp4.b64.part* | base64 -d > promo/cheese-or-poo-promo-v3.mp4
 cat promo/day2-so-close-v2.mp4.b64.part* | base64 -d > promo/day2-so-close-v2.mp4
 cat promo/picnic-promo-v1.mp4.b64.part* | base64 -d > promo/picnic-promo-v1.mp4
+cat promo/level47-promo-v1.mp4.b64.part* | base64 -d > promo/level47-promo-v1.mp4
+cat promo/picnic-promo-v3-white.mp4.b64.part* | base64 -d > promo/picnic-promo-v3-white.mp4
 base64 -d promo/cheese-or-poo-cover.jpg.b64 > promo/cheese-or-poo-cover.jpg
 base64 -d promo/launch-kit/profile-picture.png.b64 > promo/launch-kit/profile-picture.png
 sha256sum -c SHA256SUMS.txt
 ```
 
-Open `index.html` to play (Build v95). Game SHA-256: `b33fc5b1ee499a44ebbcd89fafe395099af4ee06f34c8a0f905c6458a3e455dc`
+Open `index.html` to play (Build v101). Game SHA-256: `c0303db7702e5d1a392c5bae1b2fb81106878be21d126fc2104b5ddc7e07d285`
 
 ## Protected version — Build v49 (approved by John, 19 December 2026)
 
