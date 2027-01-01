@@ -1,15 +1,15 @@
 # Cheese or Poo?
 
-Backup of John's game, promo videos, picnic film and launch kit. Last updated 25 December 2026 (Build v84, 72 levels — current work, not yet approved by John).
+Backup of John's game, promo videos, picnic film and launch kit. Last updated 31 December 2026 (Build v89, 72 levels — current work, not yet approved by John; backed up at his "Push the backup to GitHub now" on 28 December).
 
 Tagline: **time it just right**. The mouse is Cheese; the cuckoo is Poo.
 
-## Game (Build v84) — 72 levels
+## Game (Build v89) — 72 levels
 
 - **Levels 1-20, clock:** stop the longcase-clock pendulum in the glowing zone; faster each level, butterflies 10-20. Win: Cheese runs up, sits on the ledge in front of the closed cuckoo door at climbing size, nibbles 10 seconds, waves, goes inside. Miss/time-up: Poo out backwards, poos, encores frontwards. Live correct-time hands, recorded tick-tock, no perch.
 - **Levels 21-41, valley:** Cheese and (family levels) 10 babies time jumps across swings/crossings; all must make it. Miss: river, Poo poos to the bottom of the valley.
 - **Levels 42-51, hot-air balloon:** Cheese drops parachuting cheese parcels to 10 babies over different terrain; lively babies (not in a line), correctly scaled animals with real gait/flap cycles, rabbits popping heads from grass. Keep trying full 90 seconds, one parachute at a time until it lands.
-- **Levels 52-72, Christmas sleigh:** Cheese in a beautiful ornate sleigh pulled by galloping reindeer whooshes/swoops over snowy Christmas terrain, dropping parcels to Santa-hatted babies, down chimneys and into stockings. Twinkling stars, falling snow, snow on the ground, snowmen, children having snowball fights with real walking legs, little elves, real Christmas tree with twinkly fairy lights and star on top, all to proper scale. Tree-ornament collection across the set. Poo in a Santa hat poos coal on time-up.
+- **Levels 52-72, Christmas sleigh:** Santa drives a beautiful ornate sleigh pulled by galloping reindeer, whooshing/swooping across town over snowy Christmas terrain with proper stone-built houses. Children jump up for the presents below; Santa travels across town dropping presents on target to the children (different clothes on every reset), and the last drop is cheese to Cheese the mouse, who runs, jumps and catches it on target. Twinkling stars, falling snow, snow on the ground, snowmen, children having snowball fights with real walking legs, little elves with feet planted, fox on the ground, real Christmas tree with twinkly fairy lights and star on top, all to proper scale. Tree-ornament collection across the set. Poo in a Santa hat poos coal on time-up.
 - **Timers:** countdown counts until completed or failed, then pauses once the level is completed. 30 seconds clock/single; shared 90 seconds family/balloon/sleigh drops.
 - **Failure:** after Poo has done his poo the level restarts completely by itself.
 - **Celebration:** picnic film (11 mice, cheese and grapes; approved 24 Dec) plays to the end after every completed level; can be skipped, but if nothing is pressed it plays out before NEXT LEVEL.
@@ -24,7 +24,7 @@ Tagline: **time it just right**. The mouse is Cheese; the cuckoo is Poo.
 ## Pending
 
 - Longer ring-a-ring o' roses picnic film: weekly video limit hit 24 Dec; daily check, John told when reset. Approved picnic stays meanwhile.
-- Build v84 is current work backed up at John's request, not an approved/protected version.
+- Build v89 is current work backed up at John's request, not an approved/protected version.
 
 ## Restore
 
@@ -38,7 +38,7 @@ base64 -d promo/launch-kit/profile-picture.png.b64 > promo/launch-kit/profile-pi
 sha256sum -c SHA256SUMS.txt
 ```
 
-Open `index.html` to play (Build v84). Game SHA-256: `f0d991eb4ebf2de19ee94f1c52816036684d0dc4302ac186e1caa9435bc5bf4c`
+Open `index.html` to play (Build v89). Game SHA-256: `d44b222ace87440bf04bd612e30dd8311e56f200a1962538e42ba817492ea118`
 
 ## Protected version — Build v49 (approved by John, 19 December 2026)
 

@@ -1,9 +1,9 @@
-# Backup notes — 25 December 2026 (Build v84)
+# Backup notes — 31 December 2026 (Build v89)
 
 ## What is in this backup
 
-- Game Build v84 (72 levels) as 28 base64 parts `index.html.b64.part00`-`part27`. Game SHA-256 `f0d991eb4ebf2de19ee94f1c52816036684d0dc4302ac186e1caa9435bc5bf4c`, Build v84 marker confirmed, locally rebuilt from parts byte-identical before pushing. Current work backed up at John's request 25 Dec evening; not approved/protected.
-- Since Build v72 backup: picnic playback rebuilt to play to the end (skip optional, countdown pauses on completion), balloon babies lively/scattered, animal gait cycles (no cardboard cutouts), rabbits popping from grass with turning heads, Christmas sleigh levels 52-72 (reindeer sleigh parcel drops, twinkling stars, snow, elves, snowmen, snowball-fight children walking properly, real tree with twinkly lights and star, sleigh whooshing).
+- Game Build v89 (72 levels) as 28 base64 parts `index.html.b64.part00`-`part27`. Game SHA-256 `d44b222ace87440bf04bd612e30dd8311e56f200a1962538e42ba817492ea118`, Build v89 marker confirmed, locally rebuilt from parts byte-identical before pushing. Backed up at John's "Push the backup to GitHub now" 28 December 2026; current work, not approved/protected.
+- Since Build v84 backup (v85-v89): Santa travels across town, children in different clothes on every reset jumping for presents, presents dropped on target, last drop cheese to Cheese who runs/jumps/catches on target; plus fox back on the ground (not rooftops), twinkling stars visible, sleigh swooshing much harder, proper stone-built houses, elves grounded with boots in snow, and Christmas levels changed to Santa driving the sleigh across town, children jumping for presents, presents dropped on target to the children and a piece of cheese dropped for Cheese the mouse to run, jump and catch.
 - Picnic film and both promo videos, cover, captions, launch kit already on GitHub from earlier backups, unchanged; checksums in SHA256SUMS.txt.
 - Music: balloon CC0 "Wandering Mirror" (Kaino.dev); Christmas public-domain carols, original arrangement; credits footer only.
 - Superseded `index.html.part00`-`part04` remain in repo untouched, not part of this backup.
