@@ -1,11 +1,11 @@
 # Cheese or Poo?
 
-Backup of John's game, promo videos, picnic film and launch kit. Last updated 1 January 2027 late evening (Build v104, 100 levels — current work, backed up at John's "Backup everything").
+Backup of John's game, promo videos, picnic film and launch kit. Last updated 2 January 2027 (Build v106, 100 levels — current work).
 
 Tagline: **time it just right**. The mouse is Cheese; the cuckoo is Poo.
 Playable public link: https://y5000pc-svg.github.io/cheese-or-poo/ (GitHub Pages, `gh-pages` branch).
 
-## Game (Build v104) — 100 levels
+## Game (Build v106) — 100 levels
 
 - **Levels 1-20, clock:** stop the longcase-clock pendulum in the glowing zone; faster each level, butterflies 10-20. Win: Cheese runs up, sits on the ledge in front of the closed cuckoo door at climbing size, nibbles 10 seconds, waves, goes inside. Miss/time-up: Poo out backwards, poos, encores frontwards. Live correct-time hands, recorded tick-tock, no perch.
 - **Levels 21-41, valley:** Cheese and (family levels) 10 babies time jumps across swings/crossings; all must make it. Miss: river, Poo poos to the bottom of the valley. Level 28 rolling log travels back and forth across the river; Level 31 rope bridge gives much more opportunity to cross; levels 34-40 redesigned as eight different one-tap games; Level 41 is now the first balloon stage (balloon levels 41-51).
@@ -15,7 +15,7 @@ Playable public link: https://y5000pc-svg.github.io/cheese-or-poo/ (GitHub Pages
 - **Desktop:** game uses the whole computer screen (v100), same brightness/sharpness across (v96), FULL SCREEN button; phone layout unchanged.
 - **Timers:** countdown counts until completed or failed, then pauses once completed. 30 seconds clock/single; shared 90 seconds family/balloon/sleigh drops.
 - **Failure:** after Poo has done his poo the level restarts completely by itself.
-- **Levels 73-100, circus:** one big top ring — tightrope 73-76, trapeze 77-80, cannon through hoops 81-84, cheese juggling 85-88, unicycle dodging Poo's droppings 89-92, seesaw launch 93-96, Grand Parade 97-99, Grand Finale 100. Photorealistic white mice at same sizes on circus levels only (v103); top boxes fade while Poo performs so nothing blocks him (v104).
+- **Levels 73-100, circus:** one big top ring — tightrope 73-76, trapeze 77-80, cannon through hoops 81-84, cheese juggling 85-88, unicycle dodging Poo's droppings 89-92, seesaw launch 93-96, Grand Parade 97-99, Grand Finale 100. Photorealistic white mice at same sizes on circus levels only (v103); top boxes fade while Poo performs so nothing blocks him (v104). Circus music: United States Marine Band playing Fučík's "Entry of the Gladiators", public-domain recording of a public-domain tune, looping on circus levels only (v106).
 - LEVEL display and ADMIN jump (1-100).
 - **Music:** balloon "Wandering Mirror" Kaino.dev CC0 1.0 public domain; Christmas original arrangement of public-domain carols; picnic piano CC0 recorded samples. Credits in footer only, not on play screen.
 
@@ -42,7 +42,7 @@ base64 -d promo/launch-kit/profile-picture.png.b64 > promo/launch-kit/profile-pi
 sha256sum -c SHA256SUMS.txt
 ```
 
-Open `index.html` to play (Build v104). Game SHA-256: `584ae989f6c50ff1a63848bafe6fd46c5c60e17d409c17daff83066046eba39c`
+Open `index.html` to play (Build v106). Game SHA-256: `3a4084fe3ffe63304d054874b01b588c0238027fa7b4f6c30de8b3c36ca87157`
 
 ## Protected version — Build v49 (approved by John, 19 December 2026)
 
